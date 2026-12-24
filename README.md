@@ -1,4 +1,7 @@
 # Student Attendance System
+
+![AMS portal role selection](ams-portal.png)
+
 LIVE DEMO:https://dsuams.vercel.app/
 
 
