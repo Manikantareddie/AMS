@@ -2,6 +2,8 @@
 
 ![AMS portal role selection](ams-portal.png)
 
+![AMS main admin dashboard](ams-dashboard.png)
+
 LIVE DEMO:https://dsuams.vercel.app/
 
 
